@@ -1,10 +1,13 @@
-##📝 Todo App
+📝 Todo App
 
 A Full-Stack Todo Application built with Flutter for the frontend and Node.js (Express) for the backend.
 This app allows users to manage their daily tasks efficiently — creating, updating, marking as completed, and deleting todos — all through a smooth, responsive interface powered by Flutter and a robust RESTful API built with Node.js.
 
 
-#🚀 Features
+
+
+
+🚀 Features
 
 ✨ Add, edit, delete todos
 
@@ -20,7 +23,13 @@ This app allows users to manage their daily tasks efficiently — creating, upda
 
 
 
-#🧩 Tech Stack
+
+
+
+
+
+
+🧩 Tech Stack
 Frontend (Client)
 
 Flutter — Cross-platform mobile framework
@@ -44,10 +53,13 @@ dotenv — For environment variables
 
 
 
-#⚙️ Installation & Setup
+
+
+
+⚙️ Installation & Setup
 
 1️⃣ Clone the Repository
-git clone https://github.com/HadiEbrahimi/todo-app.git
+git clone https://github.com/HadiEbrahmi/Full-Stack-Todo-App.git
 cd todo-app
 
 2️⃣ Backend Setup
@@ -65,12 +77,12 @@ Then run:
 
 npm start
 
-#3️⃣ Frontend Setup
+3️⃣ Frontend Setup
 cd ../client
 flutter pub get
 flutter run
 
-#🌐 API Endpoints
+🌐 API Endpoints
 Method	Endpoint	Description
 GET	/api/todos	Get all todos
 POST	/api/todos	Create a new todo
